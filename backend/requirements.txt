@@ -1,0 +1,24 @@
+# Flask and core dependencies
+Flask==2.3.3
+Flask-SQLAlchemy==3.0.5
+Flask-CORS==4.0.0
+Flask-Session==0.5.0
+Flask-Migrate==4.0.5
+SQLAlchemy==2.0.23
+
+# Session storage
+cachelib==0.10.2
+
+# Python utilities
+python-dotenv==1.0.0
+
+# Date/time handling (already in Python, but explicit for clarity)
+python-dateutil==2.8.2
+
+# QR Code generation
+qrcode[pil]==7.4.2
+Pillow==10.0.1
+
+# Email Notifications (using built-in smtplib)
+# No additional dependencies needed for email functionality
+requests==2.31.0
